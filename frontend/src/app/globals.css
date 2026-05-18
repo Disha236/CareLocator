@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  /* Medical Theme Colors */
+  --background: #f8fafc; /* soft gray/white */
+  --foreground: #1e293b; /* dark slate gray */
+  --primary: #2563eb; /* medical blue */
+  --primary-foreground: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0f172a;
+    --foreground: #f8fafc;
+    --primary: #3b82f6; /* slightly lighter blue for dark mode */
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
